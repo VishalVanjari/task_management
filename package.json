@@ -1,0 +1,15 @@
+{
+  "name": "task-management-system",
+  "version": "1.0.0",
+  "description": "Full-stack task management application",
+  "scripts": {
+    "dev": "./start-dev.sh",
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "start-backend": "cd backend && npm run dev",
+    "start-frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build"
+  },
+  "keywords": ["task-management", "react", "nodejs", "express", "postgresql"],
+  "author": "",
+  "license": "MIT"
+}
